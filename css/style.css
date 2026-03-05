@@ -1,0 +1,23 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+body.loaded {
+  opacity: 1;
+}
+
+/* Header styles */
+header.scrolled {
+  background-color: rgba(78, 52, 46, 0.95);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  backdrop-filter: blur(4px);
+}
+
+/* Active Nav Link */
+.nav-link.active {
+    color: #D7A86E;
+    font-weight: 600;
+}
